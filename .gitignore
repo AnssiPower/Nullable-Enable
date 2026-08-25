@@ -1,0 +1,21 @@
+# Whitelist. Everything in this folder is local working data unless listed below.
+# The WebCore checkout, agent worktrees and temp/ are therefore never tracked,
+# and a new worktree needs no change here.
+
+/*
+
+!/.gitignore
+!/CLAUDE.md
+!/.claude/
+
+# Nullable migration tooling and plan documents are tracked project content.
+!/scripts/
+!/docs/
+
+# Machine-local Claude Code overrides stay out even though .claude/ is tracked.
+.claude/settings.local.json
+
+# Python artifacts inside the tracked scripts/ tree.
+__pycache__/
+*.pyc
+.pytest_cache/
